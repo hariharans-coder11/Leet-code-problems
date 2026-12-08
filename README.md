@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0279-perfect-squares](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0279-perfect-squares) |
+| [0412-fizz-buzz](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0065-valid-number](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0065-valid-number) |
 | [0125-valid-palindrome](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0127-word-ladder) |
+| [0412-fizz-buzz](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0709-to-lower-case) |
 | [0917-reverse-only-letters](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0917-reverse-only-letters) |
 ## Trie
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0054-spiral-matrix) |
+| [0412-fizz-buzz](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0412-fizz-buzz) |
 | [0867-transpose-matrix](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0867-transpose-matrix) |
 ## Concurrency
 |  |
