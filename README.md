@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0412-fizz-buzz) |
 | [0709-to-lower-case](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0709-to-lower-case) |
 | [0917-reverse-only-letters](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0917-reverse-only-letters) |
+| [1021-remove-outermost-parentheses](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/1021-remove-outermost-parentheses) |
 ## Trie
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0496-next-greater-element-i) |
 | [0769-max-chunks-to-make-sorted](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0769-max-chunks-to-make-sorted) |
+| [1021-remove-outermost-parentheses](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0020-valid-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/1021-remove-outermost-parentheses) |
 ## Dynamic Programming
 |  |
 | ------- |
