@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0709-to-lower-case) |
 | [0917-reverse-only-letters](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0917-reverse-only-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/1021-remove-outermost-parentheses) |
+| [3983-subsequence-after-one-replacement](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/0917-reverse-only-letters) |
+| [3983-subsequence-after-one-replacement](https://github.com/hariharans-coder11/Leet-code-problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
